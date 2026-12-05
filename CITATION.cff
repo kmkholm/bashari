@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "bashari: a Claude skill for human academic writing"
+type: software
+authors:
+  - family-names: Tawfik
+    given-names: Mohammed
+    orcid: "https://orcid.org/0000-0002-1227-387X"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/kmkholm/bashari"
+keywords:
+  - academic writing
+  - Claude skill
+  - scientific writing
